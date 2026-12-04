@@ -1,4 +1,12 @@
-body{
+body {
+    background-color: lightblue;
+}
 
-  background-color: #c42d2d;
+h2 {
+    color: red;
+}
+
+#myImage {
+    width: 300px;
+    height: 200px;
 }
