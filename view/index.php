@@ -1,12 +1,17 @@
-
 <!DOCTYPE html>
 <html>
 <head>
     <title>Simple PHP Form</title>
+
+    <!-- CSS File Connect -->
+    <link rel="stylesheet" href="../css/style.css">
+
 </head>
 <body>
 
     <h2>PHP Registration Form</h2>
+
+    <img id="myImage" src="../view/image/index.jpg" alt="My Picture">
 
     <form method="POST">
         Enter Your Name:
