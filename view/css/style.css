@@ -1,12 +1,71 @@
+
+/* Full Background Image */
 body {
-    background-color: lightblue;
+    background-image: url("../image/index.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
 }
 
-h2 {
-    color: red;
+/* Heading Design */
+h1 {
+    color: white;
+}
+h3 {
+    color: white;
 }
 
+/* Form Design */
+form {
+    color: white;
+}
+
+/* Remove Image Tag */
 #myImage {
-    width: 300px;
-    height: 200px;
+    display: none;
+}
+.textf{
+  text-align:center;
+  text-top: 500px;
+  padding-top: 250px;
+
+}
+button  {
+    background-color: rgb(78, 101, 94);
+    color: #010709;
+    text-align: center;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 600px;
+        margin-top: 50px;
+
+
+    
+}
+#blogin  {
+    background-color: rgb(78, 101, 94);
+    color: #081519;
+    text-align: center;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 85px;
+        margin-top: 50px;
+
+
+    
+}
+
+button:hover {
+    background-color: rgb(122, 215, 206);
+}
+#blogin:hover {
+    background-color: rgb(122, 175, 215);
 }

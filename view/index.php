@@ -8,25 +8,34 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <div class="textf">
 
-    <h2>PHP Registration Form</h2>
+    <h1>welcome</h1>
+    <h3>To</h3>
+    <h1>  GIM   </h1> 
 
-  <img id="myImage" src="image/index.jpg" alt="My Picture">
+    </div >
 
-    <form method="POST">
-        Enter Your Name:
-        <input type="text" name="username" required>
+    <div >
+    <button id="breg" type="button" onclick="window.location.href='registration.php'" class="reg-btn">
+    Registration
+    </button>
 
-        <button type="submit" name="submit">Submit</button>
-    </form>
+    <button id="blogin" type="button" onclick="window.location.href='login.php'" class="reg-btn">
+    Login
+    </button
+    
 
-    <?php
-    if (isset($_POST['submit'])) {
-        $name = $_POST['username'];
 
-        echo "<h3>Welcome, " . htmlspecialchars($name) . "!</h3>";
-    }
-    ?>
+    </div>
+
+ 
+
+
+    <img id="myImage" src="image/index.jpg" alt="My Picture">
+
+
+
 
 </body>
 </html>
