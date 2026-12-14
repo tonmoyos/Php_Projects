@@ -1,0 +1,148 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body.gim-login-body {
+    min-height: 100vh;
+    background-color: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Main Split Layout */
+.gim-login-layout {
+    width: 100%;
+    max-width: 960px;
+    min-height: 560px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+}
+
+/* Left Side: Tall Vertical Image */
+.gim-login-pic-box {
+    flex: 1.1;
+    background-color: #0f172a;
+    position: relative;
+    overflow: hidden;
+}
+
+.gim-login-pic-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Right Side: Login Form */
+.gim-login-form-box {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 36px;
+    background-color: #ffffff;
+}
+
+.gim-login-card {
+    width: 100%;
+    max-width: 360px;
+    display: flex;
+    flex-direction: column;
+}
+
+.gim-login-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 24px;
+    text-align: left;
+}
+
+.gim-login-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+.gim-login-input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #0f172a;
+    background-color: #f8fafc;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.gim-login-input:focus {
+    outline: none;
+    border-color: #2563eb;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Buttons */
+.gim-login-btn {
+    width: 100%;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.gim-login-btn:active {
+    transform: scale(0.99);
+}
+
+.gim-login-submit {
+    background-color: #2563eb;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.gim-login-submit:hover {
+    background-color: #1d4ed8;
+}
+
+.gim-login-back {
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
+
+.gim-login-back:hover {
+    background-color: #cbd5e1;
+}
+
+/* Responsive Design for Mobile / Tablet */
+@media (max-width: 768px) {
+    .gim-login-layout {
+        flex-direction: column;
+        min-height: auto;
+        max-width: 440px;
+    }
+
+    .gim-login-pic-box {
+        flex: none;
+        height: 220px;
+    }
+
+    .gim-login-form-box {
+        padding: 28px 24px;
+    }
+}

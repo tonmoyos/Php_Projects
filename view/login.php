@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login - GIM</title>
 
-    <!-- view/css/style.css কানেক্ট করা হলো -->
-    <link rel="stylesheet" href="view/css/style.css">
+    <!-- view/css/login.css কানেক্ট করা হলো -->
+    <link rel="stylesheet" href="css/login.css">
 </head>
 <body class="gim-login-body">
 
