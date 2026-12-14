@@ -1,3 +1,4 @@
+
 /* Full Background Image */
 body {
     background-image: url("../image/index.jpg");
@@ -12,17 +13,26 @@ body {
 h1 {
     color: white;
 }
-
 h3 {
     color: white;
 }
 
-.textf {
-    text-align: center;
-    padding-top: 250px;
+/* Form Design */
+form {
+    color: white;
 }
 
-button {
+/* Remove Image Tag */
+#myImage {
+    display: none;
+}
+.textf{
+  text-align:center;
+  text-top: 500px;
+  padding-top: 250px;
+
+}
+button  {
     background-color: rgb(78, 101, 94);
     color: #010709;
     text-align: center;
@@ -32,9 +42,30 @@ button {
     cursor: pointer;
     font-size: 18px;
     margin-left: 600px;
-    margin-top: 50px;
+        margin-top: 50px;
+
+
+    
+}
+#blogin  {
+    background-color: rgb(78, 101, 94);
+    color: #081519;
+    text-align: center;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 85px;
+        margin-top: 50px;
+
+
+    
 }
 
 button:hover {
     background-color: rgb(122, 215, 206);
+}
+#blogin:hover {
+    background-color: rgb(122, 175, 215);
 }

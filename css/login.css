@@ -8,7 +8,7 @@
 
 body.gim-login-body {
     min-height: 100vh;
-    background-color: #f1f5f9;
+    background-color: #0f172a;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -22,7 +22,7 @@ body.gim-login-body {
     min-height: 560px;
     background-color: #ffffff;
     border-radius: 16px;
-    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
     overflow: hidden;
     display: flex;
     flex-direction: row;
@@ -31,7 +31,7 @@ body.gim-login-body {
 /* Left Side: Tall Vertical Image */
 .gim-login-pic-box {
     flex: 1.1;
-    background-color: #0f172a;
+    background-color: #111827;
     position: relative;
     overflow: hidden;
 }
@@ -63,15 +63,26 @@ body.gim-login-body {
 .gim-login-title {
     font-size: 28px;
     font-weight: 700;
-    color: #0f172a;
+    color: #111827;
     margin-bottom: 24px;
     text-align: left;
+}
+
+.gim-login-error {
+    color: #b91c1c;
+    background-color: #fee2e2;
+    border: 1px solid #fecaca;
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: 13px;
+    font-weight: 500;
 }
 
 .gim-login-label {
     font-size: 14px;
     font-weight: 600;
-    color: #334155;
+    color: #374151;
     margin-bottom: 6px;
 }
 
@@ -79,19 +90,19 @@ body.gim-login-body {
     width: 100%;
     padding: 12px 14px;
     margin-bottom: 18px;
-    border: 1.5px solid #cbd5e1;
+    border: 1.5px solid #d1d5db;
     border-radius: 8px;
     font-size: 14px;
-    color: #0f172a;
-    background-color: #f8fafc;
+    color: #111827;
+    background-color: #f9fafb;
     transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
 .gim-login-input:focus {
     outline: none;
-    border-color: #2563eb;
+    border-color: #ea580c;
     background-color: #ffffff;
-    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.16);
 }
 
 /* Buttons */
@@ -111,22 +122,22 @@ body.gim-login-body {
 }
 
 .gim-login-submit {
-    background-color: #2563eb;
+    background-color: #ea580c;
     color: #ffffff;
     margin-bottom: 10px;
 }
 
 .gim-login-submit:hover {
-    background-color: #1d4ed8;
+    background-color: #c2410c;
 }
 
 .gim-login-back {
-    background-color: #e2e8f0;
-    color: #1e293b;
+    background-color: #e5e7eb;
+    color: #1f2937;
 }
 
 .gim-login-back:hover {
-    background-color: #cbd5e1;
+    background-color: #d1d5db;
 }
 
 /* Responsive Design for Mobile / Tablet */
